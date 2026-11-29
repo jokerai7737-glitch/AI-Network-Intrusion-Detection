@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="Per-flow model comparison and ensemble diagram">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#64748b"/></marker>
+    <style>
+      .box{fill:#f8fafc;stroke:#64748b;stroke-width:1.4;rx:10}
+      .main{font:600 15px Arial,sans-serif;fill:#0f172a}
+      .sub{font:12px Arial,sans-serif;fill:#475569}
+      .line{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="box" x="275" y="18" width="210" height="58"/>
+  <text class="main" x="380" y="42" text-anchor="middle">One network flow</text>
+  <text class="sub" x="380" y="60" text-anchor="middle">76 numeric features</text>
+  <path class="line" d="M380 76 V104 H130 V132"/>
+  <path class="line" d="M380 76 V132"/>
+  <path class="line" d="M380 104 H630 V132"/>
+  <rect class="box" x="35" y="134" width="190" height="62"/>
+  <text class="main" x="130" y="160" text-anchor="middle">Random Forest</text>
+  <text class="sub" x="130" y="179" text-anchor="middle">Classical baseline</text>
+  <rect class="box" x="285" y="134" width="190" height="62"/>
+  <text class="main" x="380" y="160" text-anchor="middle">1D-CNN</text>
+  <text class="sub" x="380" y="179" text-anchor="middle">Deep-learning model</text>
+  <rect class="box" x="535" y="134" width="190" height="62"/>
+  <text class="main" x="630" y="160" text-anchor="middle">Transformer</text>
+  <text class="sub" x="630" y="179" text-anchor="middle">Attention-based model</text>
+  <path class="line" d="M380 196 V224 H505 V248"/>
+  <path class="line" d="M630 196 V224 H505"/>
+  <rect class="box" x="395" y="250" width="220" height="58"/>
+  <text class="main" x="505" y="274" text-anchor="middle">Soft-vote ensemble</text>
+  <text class="sub" x="505" y="292" text-anchor="middle">Average CNN + Transformer probabilities</text>
+  <text class="sub" x="130" y="236" text-anchor="middle">Independent baseline</text>
+</svg>

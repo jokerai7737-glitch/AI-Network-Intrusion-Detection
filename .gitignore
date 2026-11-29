@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets and generated training arrays
+# The bundled X_test/y_test pair is intentionally retained for the dashboard demo.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/X_test.npy
+!data/processed/y_test.npy
+
+# Generated evaluation artifacts
+reports/*
+!reports/.gitkeep
+
+# Local logs
+*.log
